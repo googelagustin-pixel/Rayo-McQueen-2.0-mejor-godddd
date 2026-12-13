@@ -1,0 +1,12 @@
+COMPILAR EL .JAR SIN INSTALAR NADA (GitHub)
+1) Crea un repositorio en github.com (puede ser privado).
+2) Sube TODO el contenido de esta carpeta (incluida la carpeta oculta .github).
+   Lo mas facil: en el repo -> "Add file" -> "Upload files" y arrastra todo.
+3) Entra a la pestaña "Actions". Se ejecuta solo "Compilar mod" (unos 3-5 min).
+4) Cuando termine en verde, abre esa ejecucion y baja "rayomcqueen-jar" (abajo, en Artifacts).
+5) Descomprime ese zip: adentro esta rayomcqueen-1.0.0.jar
+6) Ponlo en la carpeta mods de Minecraft 1.21.1 con NeoForge instalado.
+
+SI PREFIERES COMPILAR EN TU PC
+Instala JDK 21 y Gradle 8.10+, y en esta carpeta ejecuta:  gradle build
+El jar queda en build/libs/

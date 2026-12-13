@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "rayomcqueen"
+version = "1.0.0"
+displayName = "Rayo McQueen"
+description = '''
+Rayo McQueen como vehiculo montable: mas rapido que un caballo, con receta de crafteo.
+'''
+
+[[dependencies.rayomcqueen]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.rayomcqueen]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

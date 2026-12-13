@@ -1,0 +1,34 @@
+MOD "RAYO McQUEEN" - Minecraft Java 1.21.1 - NeoForge
+=====================================================
+
+CÓMO USARLO
+1) Bajá el MDK oficial de NeoForge para 1.21.1 (ModDevGradle) y abrilo en IntelliJ IDEA
+   o Eclipse (necesitás JDK 21).
+2) En el MDK, borrá las clases de ejemplo:  ExampleMod.java  y  Config.java
+   (están en src/main/java/...).
+3) En gradle.properties poné:
+      mod_id=rayomcqueen
+      mod_name=Rayo McQueen
+   (el resto lo podés dejar como está o personalizar).
+4) Copiá la carpeta "src" de este ZIP encima de la "src" del MDK
+   (acepta combinar/reemplazar).
+5) Probar:      ./gradlew runClient
+   Crear el .jar: ./gradlew build   ->  queda en build/libs/
+
+CÓMO SE JUEGA
+- Crafteo (en mesa de crafteo):
+      Lingote de hierro | Pararrayos | Lingote de hierro
+      Lana roja         | Bloque de redstone | Lana roja
+      Lana negra        | Lingote de hierro  | Lana negra
+- Click derecho en un bloque con el ítem: aparece Rayo.
+- Click derecho sobre Rayo: te subís.  W/A/S/D para manejar, el mouse para girar.
+- ESPACIO: salta. Apretado rápido = salto corto; manteniéndolo (barra de carga abajo) = salto alto.
+- Shift: te bajás.  Shift + click derecho (sin nadie arriba): lo guardás de nuevo como ítem.
+- Si lo matan, suelta el ítem.
+
+AJUSTES RÁPIDOS
+- Salto: RayoMcQueenEntity.java -> JUMP_STRENGTH (0.7 = ~3 bloques al máximo).
+- Velocidad: RayoMcQueenEntity.java -> SPEED (0.45 = ~2x un caballo promedio).
+- Receta: data/rayomcqueen/recipe/rayo_mcqueen.json
+- Textura: assets/rayomcqueen/textures/entity/rayo_mcqueen.png (256x128) - podés
+  reemplazarla por una tuya respetando la misma distribución.
